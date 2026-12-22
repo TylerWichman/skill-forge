@@ -1,0 +1,14 @@
+| Player | Games | Points |
+|:---|---:|---:|
+| P. NameA | 16 | 66 |
+| P. NameB | 18 | 73 |
+| P. NameC | 11 | 73 |
+| P. NameD | 18 | 57 |
+| P. NameE | 17 | 93 |
+| P. NameF | 18 | 50 |
+| P. NameG | 10 | 79 |
+| P. NameH | 18 | 54 |
+| P. NameI | 19 | 74 |
+| P. NameJ | 11 | 66 |
+| P. NameK | 16 | 52 |
+| P. NameL | 14 | 81 |

@@ -1,0 +1,1377 @@
+ticket,café,note,refund
+T1,René,"Late, cold food",194.25
+T2,René,ok,31.86
+T3,Zoë,ok,205.2
+T4,Núñez,"Said ""never again""
+called twice",224.32
+T5,Núñez,"Late, cold food",119.14
+T6,René,,204.54
+T7,Zoë,,284.17
+T8,Zoë,ok,221.93
+T9,Núñez,"Late, cold food",75.52
+T10,Zoë,,95.96
+T11,Núñez,"Said ""never again""
+called twice",48.82
+T12,Zoë,"Late, cold food",183.42
+T13,Núñez,"Said ""never again""
+called twice",164.47
+T14,René,"Late, cold food",202.89
+T15,Zoë,ok,22.02
+T16,Zoë,"Said ""never again""
+called twice",95.34
+T17,Zoë,"Late, cold food",269.43
+T18,René,"Said ""never again""
+called twice",248.26
+T19,Zoë,"Said ""never again""
+called twice",95.41
+T20,René,,195.8
+T21,Zoë,ok,168.1
+T22,Zoë,,96.25
+T23,René,"Said ""never again""
+called twice",181.77
+T24,Núñez,"Late, cold food",6.54
+T25,René,"Late, cold food",16.37
+T26,René,ok,206.25
+T27,Núñez,,47.0
+T28,Zoë,,189.91
+T29,Zoë,"Late, cold food",246.91
+T30,René,"Said ""never again""
+called twice",32.51
+T31,René,"Late, cold food",89.03
+T32,Núñez,ok,5.56
+T33,Núñez,"Said ""never again""
+called twice",31.38
+T34,René,"Late, cold food",60.42
+T35,René,"Said ""never again""
+called twice",216.23
+T36,Núñez,,113.17
+T37,Zoë,"Said ""never again""
+called twice",177.22
+T38,Zoë,ok,299.54
+T39,Zoë,"Late, cold food",154.54
+T40,Núñez,"Said ""never again""
+called twice",72.96
+T41,Zoë,ok,248.38
+T42,René,,233.71
+T43,Zoë,"Late, cold food",20.44
+T44,Zoë,ok,66.26
+T45,Núñez,ok,269.87
+T46,Núñez,"Said ""never again""
+called twice",285.29
+T47,René,"Late, cold food",291.11
+T48,Núñez,ok,207.24
+T49,Núñez,"Late, cold food",225.84
+T50,Zoë,"Late, cold food",247.59
+T51,Núñez,,26.22
+T52,Zoë,,141.54
+T53,René,,37.23
+T54,René,ok,238.99
+T55,Núñez,,241.14
+T56,Núñez,"Said ""never again""
+called twice",287.37
+T57,Núñez,"Said ""never again""
+called twice",265.47
+T58,Zoë,"Said ""never again""
+called twice",282.05
+T59,Zoë,"Said ""never again""
+called twice",14.67
+T60,René,"Said ""never again""
+called twice",287.01
+T61,Núñez,,18.85
+T62,Zoë,"Said ""never again""
+called twice",140.85
+T63,Zoë,,261.76
+T64,Núñez,"Late, cold food",115.81
+T65,René,"Late, cold food",210.31
+T66,Núñez,"Late, cold food",158.51
+T67,Núñez,"Late, cold food",129.49
+T68,Núñez,"Said ""never again""
+called twice",214.66
+T69,René,ok,31.57
+T70,René,"Said ""never again""
+called twice",25.85
+T71,Zoë,"Late, cold food",45.29
+T72,René,"Said ""never again""
+called twice",63.57
+T73,Núñez,ok,87.89
+T74,René,"Said ""never again""
+called twice",160.56
+T75,Zoë,,92.19
+T76,René,,134.55
+T77,René,,207.4
+T78,Núñez,,170.09
+T79,Núñez,ok,221.96
+T80,Zoë,"Late, cold food",260.06
+T81,René,"Said ""never again""
+called twice",124.41
+T82,Zoë,"Said ""never again""
+called twice",109.74
+T83,Zoë,,185.35
+T84,Zoë,"Late, cold food",76.92
+T85,René,,46.01
+T86,Núñez,"Late, cold food",266.35
+T87,René,ok,41.76
+T88,Zoë,"Late, cold food",131.52
+T89,René,"Said ""never again""
+called twice",227.61
+T90,Zoë,"Said ""never again""
+called twice",295.87
+T91,Núñez,"Late, cold food",31.68
+T92,René,,156.44
+T93,René,,85.35
+T94,René,,299.81
+T95,Zoë,,272.93
+T96,Núñez,"Late, cold food",142.55
+T97,René,,108.33
+T98,Núñez,"Late, cold food",25.91
+T99,Núñez,"Late, cold food",33.72
+T100,Zoë,ok,221.93
+T101,Zoë,"Late, cold food",237.82
+T102,Zoë,"Late, cold food",28.61
+T103,René,"Said ""never again""
+called twice",28.79
+T104,Zoë,"Said ""never again""
+called twice",215.01
+T105,Núñez,"Late, cold food",61.43
+T106,René,,5.9
+T107,René,ok,201.77
+T108,Núñez,ok,156.44
+T109,René,"Late, cold food",247.59
+T110,René,ok,148.95
+T111,Núñez,ok,98.78
+T112,Núñez,ok,131.42
+T113,René,"Late, cold food",13.72
+T114,René,"Said ""never again""
+called twice",49.74
+T115,Zoë,,230.42
+T116,René,"Late, cold food",233.17
+T117,Zoë,"Said ""never again""
+called twice",45.19
+T118,René,"Late, cold food",43.57
+T119,René,"Late, cold food",90.74
+T120,Núñez,"Said ""never again""
+called twice",247.89
+T121,Zoë,"Late, cold food",94.45
+T122,Zoë,"Late, cold food",228.63
+T123,Núñez,ok,270.12
+T124,Núñez,ok,54.79
+T125,Zoë,"Late, cold food",109.4
+T126,Zoë,,184.15
+T127,Núñez,,167.15
+T128,Núñez,ok,269.56
+T129,Zoë,ok,211.79
+T130,Zoë,,260.07
+T131,René,,26.74
+T132,Zoë,"Said ""never again""
+called twice",54.7
+T133,Zoë,,239.79
+T134,Núñez,,293.59
+T135,René,"Late, cold food",156.8
+T136,René,,42.11
+T137,Núñez,ok,27.16
+T138,Núñez,ok,134.01
+T139,René,"Late, cold food",154.11
+T140,René,"Late, cold food",55.4
+T141,Zoë,"Late, cold food",156.55
+T142,René,,99.56
+T143,Zoë,ok,198.67
+T144,Núñez,"Late, cold food",74.57
+T145,René,ok,173.69
+T146,Zoë,,281.24
+T147,René,"Late, cold food",281.44
+T148,Núñez,"Late, cold food",212.23
+T149,Núñez,"Late, cold food",142.78
+T150,René,ok,80.39
+T151,René,ok,102.25
+T152,René,,91.49
+T153,René,,92.78
+T154,René,"Late, cold food",124.63
+T155,Zoë,ok,204.25
+T156,Zoë,"Late, cold food",81.86
+T157,Zoë,"Said ""never again""
+called twice",289.32
+T158,René,ok,12.04
+T159,Zoë,,69.65
+T160,Zoë,ok,186.46
+T161,Núñez,"Said ""never again""
+called twice",239.94
+T162,Zoë,ok,175.35
+T163,Zoë,ok,26.67
+T164,René,"Late, cold food",194.52
+T165,René,ok,249.56
+T166,René,ok,230.92
+T167,Zoë,"Said ""never again""
+called twice",24.04
+T168,Zoë,"Late, cold food",10.78
+T169,Zoë,"Late, cold food",39.95
+T170,Zoë,"Late, cold food",232.77
+T171,Zoë,"Said ""never again""
+called twice",89.75
+T172,René,,44.86
+T173,Núñez,"Late, cold food",217.35
+T174,Zoë,ok,227.81
+T175,René,ok,205.94
+T176,René,,34.47
+T177,René,"Late, cold food",252.36
+T178,Núñez,"Said ""never again""
+called twice",62.91
+T179,Núñez,,6.98
+T180,Núñez,,97.23
+T181,René,"Late, cold food",256.26
+T182,Núñez,"Late, cold food",252.19
+T183,Zoë,"Said ""never again""
+called twice",268.73
+T184,Núñez,ok,11.95
+T185,René,ok,280.45
+T186,Zoë,ok,280.28
+T187,Núñez,"Said ""never again""
+called twice",85.01
+T188,Zoë,,138.93
+T189,Núñez,"Said ""never again""
+called twice",230.9
+T190,Zoë,"Late, cold food",264.52
+T191,Núñez,"Said ""never again""
+called twice",131.73
+T192,René,"Late, cold food",280.25
+T193,René,"Said ""never again""
+called twice",260.59
+T194,Zoë,ok,227.42
+T195,Núñez,,75.51
+T196,René,"Late, cold food",91.13
+T197,René,ok,8.01
+T198,René,"Said ""never again""
+called twice",264.75
+T199,Zoë,,51.23
+T200,René,ok,281.81
+T201,Núñez,,241.8
+T202,René,"Late, cold food",101.3
+T203,Núñez,"Said ""never again""
+called twice",249.45
+T204,Zoë,"Late, cold food",248.35
+T205,Zoë,"Said ""never again""
+called twice",122.51
+T206,Zoë,,263.05
+T207,René,,47.4
+T208,Zoë,ok,163.91
+T209,René,ok,147.27
+T210,René,,9.24
+T211,Zoë,"Late, cold food",48.89
+T212,Zoë,,13.55
+T213,René,"Late, cold food",42.84
+T214,Núñez,ok,269.69
+T215,Núñez,"Said ""never again""
+called twice",89.68
+T216,René,ok,167.23
+T217,Zoë,ok,228.8
+T218,Núñez,ok,85.17
+T219,René,,85.67
+T220,René,ok,157.15
+T221,René,"Late, cold food",174.56
+T222,René,"Late, cold food",59.8
+T223,Zoë,ok,73.93
+T224,Zoë,"Said ""never again""
+called twice",7.63
+T225,René,,32.39
+T226,Núñez,"Late, cold food",213.87
+T227,René,ok,154.87
+T228,René,ok,158.45
+T229,Núñez,"Late, cold food",228.01
+T230,Núñez,"Said ""never again""
+called twice",251.34
+T231,René,"Late, cold food",109.97
+T232,René,"Said ""never again""
+called twice",20.79
+T233,Zoë,,37.25
+T234,Núñez,ok,112.15
+T235,Núñez,ok,91.19
+T236,Zoë,ok,261.82
+T237,Zoë,ok,37.42
+T238,René,"Said ""never again""
+called twice",126.69
+T239,Zoë,ok,44.81
+T240,René,"Late, cold food",159.66
+T241,René,"Said ""never again""
+called twice",215.14
+T242,Zoë,,210.07
+T243,René,"Said ""never again""
+called twice",270.86
+T244,René,,271.33
+T245,Núñez,"Late, cold food",282.27
+T246,Núñez,,67.93
+T247,Núñez,"Said ""never again""
+called twice",292.46
+T248,Zoë,ok,228.91
+T249,Zoë,,141.09
+T250,René,"Said ""never again""
+called twice",295.86
+T251,Núñez,"Said ""never again""
+called twice",56.01
+T252,René,,219.16
+T253,Zoë,,260.38
+T254,Núñez,"Said ""never again""
+called twice",281.32
+T255,Núñez,ok,81.46
+T256,Núñez,ok,122.23
+T257,Núñez,"Late, cold food",264.09
+T258,Núñez,"Said ""never again""
+called twice",220.58
+T259,Zoë,,237.96
+T260,Zoë,"Late, cold food",128.04
+T261,Núñez,ok,210.33
+T262,Zoë,ok,178.99
+T263,Núñez,ok,258.11
+T264,Núñez,ok,123.7
+T265,Núñez,ok,182.9
+T266,Zoë,"Said ""never again""
+called twice",185.33
+T267,René,,259.46
+T268,René,,54.96
+T269,Núñez,"Late, cold food",30.49
+T270,René,,62.99
+T271,Núñez,ok,216.72
+T272,Núñez,"Late, cold food",244.37
+T273,Zoë,,268.65
+T274,Zoë,ok,16.8
+T275,Zoë,ok,35.04
+T276,René,,155.22
+T277,Zoë,"Said ""never again""
+called twice",9.05
+T278,Zoë,,102.42
+T279,René,"Late, cold food",236.52
+T280,René,,210.31
+T281,René,ok,283.87
+T282,Zoë,"Said ""never again""
+called twice",93.29
+T283,Núñez,ok,211.89
+T284,René,"Said ""never again""
+called twice",273.2
+T285,René,"Said ""never again""
+called twice",189.8
+T286,Núñez,"Late, cold food",61.27
+T287,Zoë,"Late, cold food",91.52
+T288,Núñez,,82.29
+T289,René,,82.8
+T290,Zoë,"Late, cold food",137.64
+T291,Zoë,,33.0
+T292,René,"Said ""never again""
+called twice",9.35
+T293,Zoë,"Said ""never again""
+called twice",70.01
+T294,René,"Late, cold food",203.76
+T295,René,"Said ""never again""
+called twice",154.74
+T296,Núñez,"Late, cold food",176.23
+T297,Núñez,"Late, cold food",76.54
+T298,Zoë,"Late, cold food",35.43
+T299,René,"Late, cold food",11.92
+T300,Zoë,"Said ""never again""
+called twice",10.84
+T301,René,"Late, cold food",238.59
+T302,Núñez,ok,102.28
+T303,Zoë,"Said ""never again""
+called twice",283.77
+T304,Zoë,"Said ""never again""
+called twice",157.15
+T305,Núñez,"Said ""never again""
+called twice",34.39
+T306,Núñez,"Late, cold food",55.68
+T307,Zoë,"Said ""never again""
+called twice",276.72
+T308,René,,18.37
+T309,Zoë,"Said ""never again""
+called twice",53.58
+T310,Núñez,ok,41.8
+T311,René,"Late, cold food",35.25
+T312,René,ok,178.93
+T313,Núñez,"Late, cold food",187.4
+T314,Núñez,,218.03
+T315,Zoë,"Late, cold food",292.91
+T316,Núñez,ok,79.8
+T317,Núñez,"Said ""never again""
+called twice",178.86
+T318,René,"Late, cold food",183.67
+T319,Núñez,"Said ""never again""
+called twice",245.57
+T320,Núñez,"Said ""never again""
+called twice",124.13
+T321,Zoë,ok,284.64
+T322,René,ok,86.05
+T323,René,"Late, cold food",150.52
+T324,René,"Said ""never again""
+called twice",243.3
+T325,Zoë,"Late, cold food",65.69
+T326,René,ok,98.0
+T327,René,"Said ""never again""
+called twice",273.56
+T328,Núñez,"Said ""never again""
+called twice",116.51
+T329,Núñez,,81.55
+T330,Zoë,,209.54
+T331,Zoë,ok,175.54
+T332,René,"Late, cold food",223.22
+T333,René,ok,58.04
+T334,Núñez,"Late, cold food",10.55
+T335,Zoë,"Said ""never again""
+called twice",199.94
+T336,Zoë,"Late, cold food",64.71
+T337,Núñez,ok,58.42
+T338,Núñez,"Said ""never again""
+called twice",195.42
+T339,Núñez,"Said ""never again""
+called twice",148.47
+T340,Núñez,ok,171.95
+T341,René,,158.52
+T342,Núñez,"Late, cold food",255.1
+T343,Zoë,"Late, cold food",165.8
+T344,Zoë,"Said ""never again""
+called twice",87.33
+T345,Núñez,"Late, cold food",291.89
+T346,Zoë,"Said ""never again""
+called twice",53.14
+T347,Núñez,"Late, cold food",280.98
+T348,Núñez,"Said ""never again""
+called twice",81.73
+T349,Zoë,,150.48
+T350,Núñez,,288.33
+T351,Núñez,ok,156.05
+T352,Núñez,"Late, cold food",197.76
+T353,Núñez,"Late, cold food",152.24
+T354,Núñez,"Said ""never again""
+called twice",281.9
+T355,Núñez,,209.75
+T356,Zoë,"Late, cold food",165.2
+T357,Zoë,ok,265.79
+T358,René,ok,276.64
+T359,Zoë,"Said ""never again""
+called twice",218.28
+T360,Núñez,"Late, cold food",244.9
+T361,Zoë,ok,10.37
+T362,René,ok,269.68
+T363,Núñez,"Said ""never again""
+called twice",133.04
+T364,Zoë,"Said ""never again""
+called twice",195.56
+T365,Núñez,,17.03
+T366,Núñez,"Late, cold food",292.35
+T367,Zoë,"Said ""never again""
+called twice",126.92
+T368,Zoë,"Late, cold food",85.94
+T369,René,"Said ""never again""
+called twice",113.29
+T370,René,"Late, cold food",240.66
+T371,Zoë,"Late, cold food",164.8
+T372,René,,41.76
+T373,René,,178.26
+T374,Zoë,,213.3
+T375,Núñez,"Said ""never again""
+called twice",26.22
+T376,René,"Late, cold food",31.91
+T377,René,"Said ""never again""
+called twice",202.67
+T378,Núñez,"Said ""never again""
+called twice",287.76
+T379,Núñez,"Late, cold food",110.86
+T380,Zoë,,21.82
+T381,Núñez,"Late, cold food",26.0
+T382,Zoë,"Late, cold food",92.87
+T383,Zoë,,128.8
+T384,René,ok,285.16
+T385,Núñez,ok,267.52
+T386,Núñez,"Late, cold food",250.39
+T387,Zoë,"Said ""never again""
+called twice",292.5
+T388,René,"Said ""never again""
+called twice",105.65
+T389,Núñez,"Late, cold food",202.44
+T390,René,ok,293.42
+T391,René,,143.0
+T392,Núñez,"Late, cold food",42.71
+T393,Zoë,"Said ""never again""
+called twice",96.75
+T394,René,"Late, cold food",252.36
+T395,Núñez,ok,194.72
+T396,Zoë,"Late, cold food",78.87
+T397,René,,28.19
+T398,Zoë,,118.26
+T399,Núñez,ok,138.09
+T400,René,"Said ""never again""
+called twice",6.39
+T401,Zoë,"Said ""never again""
+called twice",145.94
+T402,Núñez,ok,21.62
+T403,Núñez,"Said ""never again""
+called twice",207.78
+T404,René,"Said ""never again""
+called twice",276.05
+T405,Zoë,ok,201.53
+T406,René,,54.41
+T407,Núñez,"Said ""never again""
+called twice",145.84
+T408,Núñez,"Said ""never again""
+called twice",58.29
+T409,René,ok,133.93
+T410,René,"Said ""never again""
+called twice",159.63
+T411,Zoë,ok,42.73
+T412,René,"Said ""never again""
+called twice",91.38
+T413,Zoë,"Late, cold food",230.28
+T414,Núñez,ok,117.38
+T415,René,ok,227.26
+T416,René,ok,5.46
+T417,Zoë,"Late, cold food",137.51
+T418,René,ok,19.51
+T419,Zoë,"Late, cold food",169.13
+T420,Zoë,"Late, cold food",86.71
+T421,René,,99.44
+T422,Zoë,"Said ""never again""
+called twice",96.53
+T423,René,ok,129.97
+T424,René,ok,92.36
+T425,Zoë,"Late, cold food",197.16
+T426,Núñez,ok,288.08
+T427,Núñez,ok,21.08
+T428,Zoë,ok,251.98
+T429,Zoë,"Said ""never again""
+called twice",36.89
+T430,Núñez,"Late, cold food",88.74
+T431,Zoë,"Said ""never again""
+called twice",183.64
+T432,Núñez,ok,47.25
+T433,Zoë,"Late, cold food",182.55
+T434,Zoë,ok,267.43
+T435,Núñez,"Said ""never again""
+called twice",241.03
+T436,René,ok,182.97
+T437,René,,33.51
+T438,René,ok,162.32
+T439,René,ok,221.14
+T440,René,"Said ""never again""
+called twice",22.57
+T441,Zoë,,237.46
+T442,Zoë,ok,92.32
+T443,Núñez,,157.41
+T444,Núñez,ok,192.18
+T445,René,,28.81
+T446,Núñez,"Said ""never again""
+called twice",216.7
+T447,René,ok,143.91
+T448,René,ok,102.36
+T449,René,ok,99.47
+T450,Núñez,"Said ""never again""
+called twice",126.26
+T451,Zoë,ok,213.58
+T452,Núñez,"Late, cold food",152.31
+T453,Núñez,,255.78
+T454,René,ok,29.98
+T455,Zoë,"Late, cold food",220.3
+T456,Núñez,ok,242.45
+T457,René,"Late, cold food",281.95
+T458,Núñez,,80.32
+T459,Zoë,ok,221.2
+T460,Núñez,ok,216.06
+T461,Zoë,"Late, cold food",105.88
+T462,Núñez,,138.63
+T463,René,"Late, cold food",193.47
+T464,Zoë,,167.37
+T465,René,,167.17
+T466,René,"Late, cold food",64.76
+T467,Zoë,"Late, cold food",241.38
+T468,René,"Said ""never again""
+called twice",167.92
+T469,Núñez,"Late, cold food",48.71
+T470,René,"Late, cold food",104.5
+T471,Núñez,"Said ""never again""
+called twice",265.26
+T472,René,,237.97
+T473,Núñez,"Late, cold food",220.26
+T474,Zoë,"Late, cold food",87.34
+T475,Núñez,ok,200.2
+T476,René,"Late, cold food",34.1
+T477,Núñez,,124.06
+T478,Zoë,"Said ""never again""
+called twice",63.05
+T479,Núñez,ok,157.1
+T480,René,"Said ""never again""
+called twice",151.83
+T481,René,"Said ""never again""
+called twice",34.0
+T482,René,ok,30.18
+T483,Núñez,,201.85
+T484,Núñez,"Said ""never again""
+called twice",192.56
+T485,Núñez,ok,73.23
+T486,Núñez,"Said ""never again""
+called twice",265.29
+T487,René,,259.21
+T488,Núñez,"Late, cold food",33.66
+T489,René,ok,165.73
+T490,Núñez,ok,217.05
+T491,René,"Said ""never again""
+called twice",55.53
+T492,Zoë,"Said ""never again""
+called twice",226.93
+T493,Núñez,ok,60.58
+T494,Zoë,"Said ""never again""
+called twice",200.81
+T495,René,,251.69
+T496,Núñez,ok,196.11
+T497,Núñez,"Said ""never again""
+called twice",19.15
+T498,Zoë,"Said ""never again""
+called twice",108.47
+T499,Núñez,"Said ""never again""
+called twice",8.23
+T500,Zoë,,103.47
+T501,Núñez,,104.83
+T502,René,,57.21
+T503,René,ok,274.89
+T504,Núñez,,253.65
+T505,Zoë,"Late, cold food",9.91
+T506,Núñez,,40.45
+T507,Núñez,"Late, cold food",235.46
+T508,Zoë,,261.98
+T509,Zoë,"Said ""never again""
+called twice",168.49
+T510,René,"Said ""never again""
+called twice",62.04
+T511,Núñez,"Late, cold food",72.8
+T512,Zoë,"Late, cold food",34.28
+T513,René,,8.61
+T514,Zoë,"Said ""never again""
+called twice",144.06
+T515,Núñez,ok,240.15
+T516,Núñez,"Said ""never again""
+called twice",44.39
+T517,Núñez,ok,222.85
+T518,Núñez,"Said ""never again""
+called twice",65.16
+T519,René,,244.27
+T520,Zoë,"Said ""never again""
+called twice",298.52
+T521,Zoë,"Late, cold food",291.59
+T522,Zoë,ok,172.81
+T523,René,,126.21
+T524,Núñez,"Late, cold food",172.96
+T525,René,"Said ""never again""
+called twice",215.28
+T526,Zoë,"Late, cold food",43.8
+T527,René,ok,51.32
+T528,Zoë,ok,7.28
+T529,Zoë,"Late, cold food",41.18
+T530,Zoë,ok,153.89
+T531,René,,200.9
+T532,René,"Late, cold food",185.48
+T533,René,"Late, cold food",99.29
+T534,Zoë,,170.95
+T535,Zoë,ok,170.02
+T536,Núñez,,298.34
+T537,Núñez,"Said ""never again""
+called twice",16.48
+T538,Zoë,"Late, cold food",70.17
+T539,Núñez,,257.85
+T540,Núñez,"Said ""never again""
+called twice",202.86
+T541,René,"Late, cold food",179.04
+T542,Núñez,ok,143.07
+T543,René,ok,55.65
+T544,Núñez,ok,65.35
+T545,René,ok,98.86
+T546,Zoë,"Late, cold food",141.91
+T547,Zoë,,140.07
+T548,René,ok,299.34
+T549,René,"Said ""never again""
+called twice",243.34
+T550,Núñez,"Late, cold food",121.51
+T551,Zoë,"Said ""never again""
+called twice",16.77
+T552,Zoë,,235.87
+T553,René,"Said ""never again""
+called twice",296.91
+T554,René,ok,17.42
+T555,René,ok,298.68
+T556,Núñez,"Late, cold food",267.43
+T557,Zoë,ok,207.2
+T558,Zoë,"Said ""never again""
+called twice",200.13
+T559,René,"Said ""never again""
+called twice",88.93
+T560,Núñez,ok,180.93
+T561,Zoë,"Said ""never again""
+called twice",160.45
+T562,René,ok,259.84
+T563,Núñez,ok,192.64
+T564,Núñez,,174.55
+T565,Núñez,,160.37
+T566,Zoë,,15.32
+T567,Zoë,,57.93
+T568,René,ok,206.76
+T569,René,,196.44
+T570,Núñez,"Said ""never again""
+called twice",53.1
+T571,Núñez,ok,278.3
+T572,Núñez,,148.3
+T573,Núñez,"Late, cold food",9.56
+T574,René,ok,235.06
+T575,Núñez,"Late, cold food",85.9
+T576,Zoë,ok,80.43
+T577,René,"Late, cold food",116.22
+T578,René,ok,164.77
+T579,René,"Said ""never again""
+called twice",43.09
+T580,Núñez,"Said ""never again""
+called twice",42.28
+T581,Zoë,"Said ""never again""
+called twice",297.45
+T582,Núñez,,116.35
+T583,René,"Late, cold food",68.95
+T584,René,,65.6
+T585,René,"Late, cold food",174.78
+T586,René,"Said ""never again""
+called twice",93.76
+T587,René,"Said ""never again""
+called twice",202.67
+T588,Núñez,ok,114.03
+T589,Zoë,ok,128.92
+T590,Núñez,"Late, cold food",197.17
+T591,Núñez,"Said ""never again""
+called twice",116.37
+T592,René,,21.97
+T593,Núñez,"Said ""never again""
+called twice",128.95
+T594,Zoë,ok,87.98
+T595,Zoë,ok,20.99
+T596,Núñez,"Late, cold food",116.26
+T597,René,"Late, cold food",210.69
+T598,Zoë,,51.46
+T599,René,ok,276.9
+T600,René,ok,92.83
+T601,Núñez,ok,97.12
+T602,René,"Late, cold food",278.91
+T603,Zoë,,267.1
+T604,Zoë,,85.94
+T605,Zoë,,239.33
+T606,René,ok,193.95
+T607,Zoë,,137.85
+T608,Núñez,,59.78
+T609,Núñez,ok,152.52
+T610,René,"Late, cold food",205.5
+T611,Núñez,ok,144.91
+T612,René,"Said ""never again""
+called twice",272.56
+T613,Núñez,,209.04
+T614,Zoë,"Late, cold food",16.59
+T615,Núñez,ok,269.26
+T616,Núñez,ok,20.02
+T617,Zoë,"Late, cold food",28.23
+T618,René,"Said ""never again""
+called twice",237.02
+T619,René,"Said ""never again""
+called twice",25.06
+T620,Zoë,"Said ""never again""
+called twice",219.31
+T621,Zoë,"Late, cold food",264.6
+T622,Núñez,"Said ""never again""
+called twice",105.64
+T623,Núñez,ok,77.18
+T624,Núñez,"Late, cold food",171.14
+T625,Zoë,"Said ""never again""
+called twice",229.2
+T626,Zoë,,166.57
+T627,Zoë,"Late, cold food",139.55
+T628,Núñez,"Said ""never again""
+called twice",94.13
+T629,Núñez,"Said ""never again""
+called twice",86.41
+T630,Núñez,ok,274.23
+T631,Zoë,,299.44
+T632,Núñez,,68.26
+T633,Núñez,"Late, cold food",113.81
+T634,Núñez,"Late, cold food",288.99
+T635,Zoë,ok,220.05
+T636,René,"Late, cold food",193.97
+T637,René,"Said ""never again""
+called twice",90.43
+T638,Zoë,,126.88
+T639,Zoë,"Said ""never again""
+called twice",36.94
+T640,Núñez,"Said ""never again""
+called twice",10.8
+T641,Núñez,"Said ""never again""
+called twice",201.46
+T642,Núñez,,296.02
+T643,René,"Said ""never again""
+called twice",63.43
+T644,René,"Late, cold food",88.86
+T645,Núñez,"Late, cold food",75.97
+T646,René,"Said ""never again""
+called twice",177.84
+T647,René,"Late, cold food",158.59
+T648,Núñez,"Late, cold food",244.16
+T649,René,ok,215.35
+T650,Zoë,,45.72
+T651,René,"Late, cold food",231.73
+T652,René,,57.1
+T653,René,"Said ""never again""
+called twice",284.31
+T654,Núñez,"Late, cold food",25.75
+T655,René,ok,124.87
+T656,René,,129.81
+T657,Zoë,"Late, cold food",238.71
+T658,Zoë,,227.01
+T659,René,ok,148.16
+T660,Núñez,"Said ""never again""
+called twice",173.16
+T661,René,"Late, cold food",255.92
+T662,Zoë,,74.41
+T663,Núñez,"Late, cold food",200.38
+T664,Zoë,,171.28
+T665,Zoë,"Said ""never again""
+called twice",161.67
+T666,Zoë,,240.35
+T667,Zoë,"Said ""never again""
+called twice",183.65
+T668,René,"Said ""never again""
+called twice",146.06
+T669,Núñez,ok,173.68
+T670,René,"Late, cold food",137.75
+T671,René,,280.45
+T672,Zoë,"Said ""never again""
+called twice",37.42
+T673,Núñez,ok,182.21
+T674,René,,63.29
+T675,Núñez,"Late, cold food",33.5
+T676,René,,122.92
+T677,René,"Late, cold food",112.12
+T678,Núñez,ok,241.76
+T679,René,"Said ""never again""
+called twice",30.48
+T680,Núñez,"Said ""never again""
+called twice",288.18
+T681,René,"Said ""never again""
+called twice",202.49
+T682,Núñez,"Late, cold food",86.57
+T683,Zoë,ok,50.87
+T684,Zoë,ok,18.73
+T685,René,ok,255.86
+T686,Núñez,"Late, cold food",109.36
+T687,Zoë,"Said ""never again""
+called twice",277.28
+T688,Zoë,"Late, cold food",292.69
+T689,Núñez,ok,94.19
+T690,Núñez,ok,292.09
+T691,Núñez,"Said ""never again""
+called twice",244.7
+T692,Zoë,ok,208.97
+T693,René,"Late, cold food",44.46
+T694,Zoë,,148.69
+T695,René,,194.15
+T696,Núñez,,283.89
+T697,René,"Said ""never again""
+called twice",298.77
+T698,René,,297.7
+T699,René,"Late, cold food",288.83
+T700,René,,280.49
+T701,Núñez,"Said ""never again""
+called twice",124.85
+T702,Núñez,"Late, cold food",205.89
+T703,René,"Late, cold food",101.37
+T704,Núñez,"Said ""never again""
+called twice",11.52
+T705,Núñez,ok,280.27
+T706,Zoë,ok,109.65
+T707,René,,122.41
+T708,René,"Said ""never again""
+called twice",43.47
+T709,Zoë,,31.38
+T710,Núñez,ok,211.18
+T711,Zoë,"Said ""never again""
+called twice",280.74
+T712,Zoë,,293.36
+T713,René,ok,173.75
+T714,René,,129.44
+T715,Zoë,"Said ""never again""
+called twice",253.35
+T716,René,,158.6
+T717,René,ok,144.4
+T718,Núñez,"Said ""never again""
+called twice",202.84
+T719,René,"Said ""never again""
+called twice",262.36
+T720,Zoë,"Late, cold food",191.96
+T721,René,"Late, cold food",184.53
+T722,René,"Late, cold food",235.11
+T723,Núñez,"Late, cold food",77.1
+T724,Núñez,"Late, cold food",200.1
+T725,René,ok,161.24
+T726,Núñez,,198.81
+T727,Zoë,"Said ""never again""
+called twice",298.36
+T728,René,,61.14
+T729,Núñez,ok,39.03
+T730,Zoë,ok,9.73
+T731,Núñez,,254.33
+T732,Núñez,"Said ""never again""
+called twice",151.49
+T733,Núñez,"Said ""never again""
+called twice",10.1
+T734,René,"Late, cold food",30.62
+T735,Núñez,"Said ""never again""
+called twice",81.99
+T736,René,"Said ""never again""
+called twice",10.22
+T737,Zoë,"Said ""never again""
+called twice",75.59
+T738,René,,278.39
+T739,Zoë,"Said ""never again""
+called twice",37.61
+T740,Zoë,ok,178.8
+T741,Núñez,"Late, cold food",132.87
+T742,Zoë,ok,160.0
+T743,Núñez,"Late, cold food",19.05
+T744,Núñez,ok,98.73
+T745,René,"Late, cold food",131.95
+T746,Zoë,"Late, cold food",288.94
+T747,Núñez,"Said ""never again""
+called twice",181.46
+T748,Zoë,"Said ""never again""
+called twice",144.52
+T749,René,ok,48.37
+T750,Núñez,,46.45
+T751,Núñez,"Late, cold food",280.73
+T752,Zoë,"Late, cold food",288.1
+T753,Núñez,,177.45
+T754,René,"Said ""never again""
+called twice",137.59
+T755,Núñez,ok,220.16
+T756,Núñez,ok,274.54
+T757,Zoë,,286.04
+T758,Núñez,ok,114.01
+T759,Núñez,ok,165.66
+T760,Núñez,"Late, cold food",193.51
+T761,René,,61.57
+T762,Núñez,"Late, cold food",198.02
+T763,Zoë,"Said ""never again""
+called twice",157.16
+T764,Zoë,"Late, cold food",55.41
+T765,René,,195.08
+T766,René,ok,239.32
+T767,Núñez,"Said ""never again""
+called twice",62.56
+T768,Zoë,ok,156.27
+T769,Zoë,"Said ""never again""
+called twice",203.34
+T770,René,"Late, cold food",82.72
+T771,Núñez,ok,24.05
+T772,Zoë,"Said ""never again""
+called twice",6.76
+T773,René,ok,148.94
+T774,Núñez,,17.56
+T775,Núñez,"Said ""never again""
+called twice",181.89
+T776,Zoë,,84.52
+T777,Núñez,"Late, cold food",226.46
+T778,René,"Late, cold food",211.83
+T779,Zoë,ok,231.79
+T780,Zoë,"Said ""never again""
+called twice",246.94
+T781,Zoë,"Late, cold food",297.62
+T782,Zoë,,195.96
+T783,Núñez,,182.34
+T784,Núñez,ok,112.53
+T785,René,,189.84
+T786,René,ok,119.67
+T787,Núñez,,70.07
+T788,Zoë,"Said ""never again""
+called twice",246.99
+T789,Zoë,"Said ""never again""
+called twice",255.4
+T790,Núñez,"Said ""never again""
+called twice",175.24
+T791,Zoë,"Late, cold food",9.33
+T792,Zoë,"Late, cold food",81.15
+T793,René,"Late, cold food",102.86
+T794,René,,12.75
+T795,René,"Said ""never again""
+called twice",196.83
+T796,René,ok,66.75
+T797,Núñez,"Said ""never again""
+called twice",220.58
+T798,René,,72.69
+T799,Núñez,ok,13.26
+T800,René,,134.62
+T801,Núñez,ok,246.21
+T802,René,,135.31
+T803,Núñez,,223.28
+T804,Núñez,ok,114.46
+T805,Zoë,ok,232.41
+T806,Núñez,"Said ""never again""
+called twice",184.23
+T807,René,"Late, cold food",42.56
+T808,Núñez,"Late, cold food",40.23
+T809,Zoë,"Late, cold food",117.78
+T810,Zoë,ok,48.47
+T811,Zoë,"Said ""never again""
+called twice",133.32
+T812,René,"Said ""never again""
+called twice",12.17
+T813,Núñez,ok,25.8
+T814,Zoë,"Said ""never again""
+called twice",211.14
+T815,Núñez,ok,195.28
+T816,Zoë,ok,87.19
+T817,Zoë,ok,145.1
+T818,Zoë,ok,94.74
+T819,René,,176.01
+T820,René,"Late, cold food",244.03
+T821,Zoë,ok,100.84
+T822,René,,229.94
+T823,Núñez,,142.55
+T824,René,"Said ""never again""
+called twice",144.78
+T825,Zoë,,95.74
+T826,Zoë,,233.75
+T827,Zoë,"Late, cold food",9.76
+T828,Zoë,"Late, cold food",54.59
+T829,Núñez,ok,177.18
+T830,Núñez,,8.95
+T831,Núñez,ok,67.34
+T832,Zoë,,144.32
+T833,René,"Said ""never again""
+called twice",94.63
+T834,René,ok,167.69
+T835,René,"Late, cold food",255.37
+T836,René,"Late, cold food",70.56
+T837,Núñez,,210.77
+T838,René,ok,282.36
+T839,Núñez,"Said ""never again""
+called twice",282.38
+T840,Núñez,"Late, cold food",18.43
+T841,Zoë,"Late, cold food",265.53
+T842,Zoë,"Late, cold food",97.72
+T843,Zoë,ok,119.6
+T844,Núñez,"Said ""never again""
+called twice",36.92
+T845,Núñez,"Said ""never again""
+called twice",39.59
+T846,Zoë,ok,53.43
+T847,Zoë,"Said ""never again""
+called twice",95.45
+T848,Zoë,"Said ""never again""
+called twice",63.23
+T849,Zoë,"Said ""never again""
+called twice",279.8
+T850,René,ok,212.4
+T851,Núñez,,150.17
+T852,Núñez,,62.22
+T853,René,"Said ""never again""
+called twice",72.51
+T854,Núñez,"Late, cold food",276.65
+T855,Núñez,,37.65
+T856,Núñez,"Said ""never again""
+called twice",87.15
+T857,Núñez,ok,113.18
+T858,Núñez,"Late, cold food",93.9
+T859,Núñez,"Said ""never again""
+called twice",206.02
+T860,René,"Said ""never again""
+called twice",105.47
+T861,Zoë,,136.54
+T862,René,,181.65
+T863,René,ok,296.56
+T864,René,"Late, cold food",161.97
+T865,René,,50.86
+T866,Núñez,ok,159.36
+T867,Zoë,ok,231.42
+T868,Zoë,"Said ""never again""
+called twice",95.47
+T869,René,"Late, cold food",42.5
+T870,Núñez,"Late, cold food",269.37
+T871,Núñez,,225.73
+T872,René,"Said ""never again""
+called twice",134.61
+T873,Zoë,"Late, cold food",78.3
+T874,Núñez,"Late, cold food",12.15
+T875,René,"Late, cold food",225.23
+T876,Núñez,,221.3
+T877,René,ok,77.27
+T878,Núñez,"Late, cold food",183.86
+T879,Núñez,"Said ""never again""
+called twice",196.53
+T880,Núñez,ok,146.19
+T881,René,,39.14
+T882,René,,69.19
+T883,René,,148.59
+T884,Núñez,"Late, cold food",180.74
+T885,René,"Late, cold food",285.03
+T886,René,"Late, cold food",135.8
+T887,Núñez,ok,129.47
+T888,Zoë,"Late, cold food",280.49
+T889,Zoë,ok,114.44
+T890,Núñez,,58.61
+T891,René,"Late, cold food",142.97
+T892,Núñez,"Said ""never again""
+called twice",73.57
+T893,Núñez,"Said ""never again""
+called twice",125.17
+T894,Núñez,,284.88
+T895,Núñez,,69.86
+T896,Zoë,ok,104.65
+T897,Zoë,ok,232.42
+T898,Núñez,"Said ""never again""
+called twice",86.18
+T899,René,"Late, cold food",26.3
+T900,René,"Said ""never again""
+called twice",35.99
+T901,René,"Said ""never again""
+called twice",271.88
+T902,René,ok,213.87
+T903,Núñez,ok,108.1
+T904,Zoë,"Said ""never again""
+called twice",244.28
+T905,René,"Said ""never again""
+called twice",206.45
+T906,Núñez,ok,288.07
+T907,Núñez,"Said ""never again""
+called twice",276.76
+T908,Zoë,ok,278.2
+T909,Zoë,"Late, cold food",130.51
+T910,Núñez,,289.21
+T911,René,"Said ""never again""
+called twice",117.2
+T912,Núñez,"Late, cold food",60.46
+T913,René,"Said ""never again""
+called twice",217.07
+T914,René,"Late, cold food",111.8
+T915,Zoë,ok,285.4
+T916,Zoë,"Said ""never again""
+called twice",140.86
+T917,Núñez,ok,240.93
+T918,Núñez,"Late, cold food",97.83
+T919,Núñez,ok,278.2
+T920,Núñez,"Late, cold food",152.49
+T921,Zoë,,117.37
+T922,Núñez,ok,256.46
+T923,Zoë,,244.87
+T924,René,ok,295.01
+T925,René,"Late, cold food",100.2
+T926,Zoë,"Late, cold food",43.25
+T927,Núñez,"Late, cold food",155.42
+T928,Núñez,"Said ""never again""
+called twice",97.76
+T929,Núñez,,265.85
+T930,René,,92.49
+T931,René,ok,125.11
+T932,Zoë,"Said ""never again""
+called twice",67.35
+T933,René,ok,209.62
+T934,Zoë,,11.21
+T935,Núñez,"Late, cold food",134.81
+T936,Zoë,"Late, cold food",80.65
+T937,Núñez,"Late, cold food",146.45
+T938,René,ok,209.01
+T939,Zoë,ok,286.48
+T940,Zoë,"Said ""never again""
+called twice",151.98
+T941,René,"Said ""never again""
+called twice",60.11
+T942,René,"Late, cold food",250.17
+T943,Núñez,"Late, cold food",286.86
+T944,René,ok,19.32
+T945,Zoë,"Late, cold food",24.3
+T946,René,"Said ""never again""
+called twice",293.12
+T947,Núñez,ok,207.39
+T948,René,"Late, cold food",92.57
+T949,René,"Late, cold food",168.41
+T950,Zoë,"Late, cold food",127.91
+T951,Núñez,"Said ""never again""
+called twice",24.63
+T952,René,ok,249.15
+T953,Zoë,,279.71
+T954,Zoë,,33.2
+T955,René,"Late, cold food",103.1
+T956,Núñez,,197.02
+T957,Zoë,,126.31
+T958,Núñez,,268.58
+T959,Núñez,"Said ""never again""
+called twice",227.4
+T960,René,,249.8
+T961,René,"Said ""never again""
+called twice",115.58
+T962,Zoë,,167.93
+T963,René,"Said ""never again""
+called twice",178.33
+T964,Zoë,"Said ""never again""
+called twice",276.73
+T965,Zoë,ok,122.89
+T966,Zoë,,123.79
+T967,René,"Late, cold food",144.61
+T968,Zoë,"Said ""never again""
+called twice",259.15
+T969,Zoë,"Said ""never again""
+called twice",228.92
+T970,Zoë,,286.0
+T971,René,,259.69
+T972,Núñez,"Late, cold food",160.88
+T973,Zoë,ok,59.49
+T974,Núñez,,79.15
+T975,Zoë,,211.98
+T976,Núñez,ok,70.59
+T977,René,"Late, cold food",216.63
+T978,René,"Said ""never again""
+called twice",46.79
+T979,Zoë,,24.62
+T980,René,,205.69
+T981,Núñez,"Late, cold food",270.88
+T982,Zoë,ok,206.96
+T983,René,"Said ""never again""
+called twice",68.62
+T984,René,"Said ""never again""
+called twice",72.34
+T985,Zoë,"Said ""never again""
+called twice",158.24
+T986,René,"Late, cold food",222.62
+T987,Núñez,,62.11
+T988,Núñez,"Said ""never again""
+called twice",112.17
+T989,Núñez,ok,116.58
+T990,Núñez,,288.13
+T991,Zoë,,254.99
+T992,Zoë,"Said ""never again""
+called twice",246.82
+T993,Núñez,"Said ""never again""
+called twice",110.97
+T994,Núñez,"Late, cold food",181.04
+T995,Núñez,,260.23
+T996,Núñez,"Late, cold food",298.27
+T997,René,"Late, cold food",163.82
+T998,Núñez,"Said ""never again""
+called twice",66.38
+T999,René,ok,51.52
+T1000,Zoë,,128.66
+T1001,Núñez,"Late, cold food",6.76
+T1002,Núñez,ok,101.74
+T1003,Zoë,"Said ""never again""
+called twice",105.44
+T1004,René,"Said ""never again""
+called twice",110.53
+T1005,Zoë,"Late, cold food",159.52
+T1006,Núñez,"Late, cold food",145.92
+T1007,René,"Late, cold food",118.41
+T1008,Zoë,,159.03
+T1009,Núñez,ok,106.45
+T1010,Zoë,,283.04
+T1011,Núñez,ok,168.62
+T1012,Núñez,"Said ""never again""
+called twice",177.69
+T1013,Núñez,"Said ""never again""
+called twice",119.45
+T1014,René,"Said ""never again""
+called twice",160.38
+T1015,Núñez,"Said ""never again""
+called twice",237.07
+T1016,René,ok,19.73
+T1017,Núñez,"Said ""never again""
+called twice",199.93
+T1018,Núñez,"Said ""never again""
+called twice",12.73
+T1019,Núñez,ok,121.64
+T1020,Zoë,ok,33.78
+T1021,Núñez,"Late, cold food",91.98
+T1022,René,"Said ""never again""
+called twice",99.56
+T1023,Zoë,"Late, cold food",275.52
+T1024,René,ok,212.5
+T1025,René,,208.99
+T1026,Zoë,,224.73
+T1027,Núñez,"Late, cold food",174.31
+T1028,Zoë,ok,54.78
+T1029,Núñez,ok,177.85
+T1030,Núñez,,100.7
+T1031,René,,259.1
+T1032,René,"Late, cold food",67.53
+T1033,Núñez,ok,281.65
+T1034,Núñez,"Said ""never again""
+called twice",253.23
+T1035,Núñez,ok,294.24
+T1036,Núñez,ok,61.46
+T1037,Zoë,,201.18
+T1038,Zoë,"Late, cold food",101.4
+T1039,René,ok,124.07
+T1040,Núñez,"Said ""never again""
+called twice",24.57
+T1041,René,"Late, cold food",19.82
+T1042,Zoë,"Late, cold food",175.81
+T1043,René,ok,157.04
+T1044,Zoë,"Said ""never again""
+called twice",17.96
+T1045,René,ok,252.13
+T1046,René,,88.74
+T1047,René,"Late, cold food",20.14
+T1048,Zoë,,100.9
+T1049,René,"Late, cold food",158.76
+T1050,Zoë,ok,287.04
+T1051,Zoë,"Late, cold food",144.16
+T1052,Zoë,,173.3
+T1053,Núñez,ok,144.22
+T1054,René,ok,218.41
+T1055,René,ok,51.79
+T1056,Núñez,ok,24.62
+T1057,Zoë,"Said ""never again""
+called twice",123.21
+T1058,Núñez,"Said ""never again""
+called twice",15.72
+T1059,René,,285.73
+T1060,Zoë,,49.63
+T1061,Zoë,ok,218.67
+T1062,René,,52.95
+T1063,Núñez,"Said ""never again""
+called twice",98.56
+T1064,Núñez,"Late, cold food",187.65
+T1065,Núñez,"Late, cold food",254.64
+T1066,Núñez,,123.97
+T1067,Zoë,"Said ""never again""
+called twice",86.54
+T1068,Núñez,,79.4
+T1069,René,,151.03
+T1070,René,"Late, cold food",279.51
+T1071,Zoë,"Said ""never again""
+called twice",281.57
+T1072,Núñez,"Late, cold food",94.2
+T1073,Zoë,"Late, cold food",251.38
+T1074,Núñez,,157.22
+T1075,René,"Late, cold food",74.88
+T1076,René,,289.69
+T1077,Núñez,ok,155.94
+T1078,Zoë,"Late, cold food",146.47
+T1079,Núñez,ok,267.2
+T1080,Zoë,ok,73.05
+T1081,René,"Said ""never again""
+called twice",287.25
+T1082,Núñez,"Said ""never again""
+called twice",40.03
+T1083,Núñez,"Said ""never again""
+called twice",147.33
+T1084,Núñez,"Said ""never again""
+called twice",284.57
+T1085,Núñez,,222.77
+T1086,René,,133.22
+T1087,Núñez,ok,116.02
+T1088,René,"Said ""never again""
+called twice",241.06
+T1089,René,ok,267.8
+T1090,René,ok,30.34
+T1091,Zoë,ok,135.85
+T1092,Zoë,ok,186.37
+T1093,Núñez,"Said ""never again""
+called twice",199.34
+T1094,Núñez,ok,166.59
+T1095,René,ok,134.57
+T1096,Zoë,"Said ""never again""
+called twice",227.09
+T1097,Núñez,"Late, cold food",47.55
+T1098,Zoë,"Late, cold food",269.8
+T1099,Núñez,"Said ""never again""
+called twice",74.05
+T1100,Núñez,"Late, cold food",270.61
